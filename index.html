@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Calendar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Simple Calendar</p>
+          <h1 id="monthLabel">Month</h1>
+        </div>
+        <div class="controls">
+          <button id="prevBtn" aria-label="Previous month">←</button>
+          <button id="todayBtn">Today</button>
+          <button id="nextBtn" aria-label="Next month">→</button>
+        </div>
+      </header>
+
+      <main class="main-grid">
+        <section class="calendar-card">
+          <div class="weekdays">
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+            <span>Sun</span>
+          </div>
+          <div id="calendarGrid" class="calendar-grid"></div>
+        </section>
+
+        <aside class="sidebar">
+          <div class="card selected-date-card">
+            <h2 id="selectedDateLabel">Select a date</h2>
+            <p id="selectedDateText">Choose any day to manage events.</p>
+          </div>
+
+          <div class="card events-card">
+            <h3>Add event</h3>
+            <form id="eventForm">
+              <input id="eventTitle" type="text" placeholder="Event title" required />
+              <textarea id="eventNotes" rows="3" placeholder="Notes"></textarea>
+              <button type="submit">Save Event</button>
+            </form>
+
+            <h3>Events</h3>
+            <ul id="eventList" class="event-list"></ul>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
